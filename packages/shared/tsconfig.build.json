@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "incremental": false,
+    "tsBuildInfoFile": null
+  },
+  "include": ["src"],
+  "exclude": ["src/**/*.spec.ts"]
+}

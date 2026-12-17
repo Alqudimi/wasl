@@ -1,0 +1,33 @@
+{
+  "name": "wasl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "وصل — منصة يمنية مفتوحة المصدر تربط المتبرعين بالدم بالحالات المحتاجة | Open-source Yemeni blood donation connector",
+  "author": "Abdulaziz Mohammed Alqudimi <abodx1234freey@gmail.com> (https://github.com/Alqudimi)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run build -w packages/shared && npm run dev -w apps/api",
+    "dev:web": "npm run build -w packages/shared && npm run dev -w apps/web",
+    "build": "npm run build -w packages/shared && npm run build -w apps/api && npm run build -w apps/web",
+    "typecheck": "npm run typecheck -w packages/shared && npm run typecheck -w apps/api && npm run typecheck -w apps/web",
+    "test": "npm run test -w packages/shared && npm run test -w apps/api",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json,yml,mjs}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,md,json,yml,mjs}\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "eslint": "^9.18.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.20.0"
+  }
+}

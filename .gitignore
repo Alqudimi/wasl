@@ -1,0 +1,17 @@
+# ملفات البناء والاعتماديات
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# بيئة التشغيل والبيانات المحلية
+.env
+.env.local
+data/
+*.db
+*.sqlite
+
+# أدوات التطوير
+.DS_Store
+*.log
+.vite/
